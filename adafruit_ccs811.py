@@ -279,10 +279,10 @@ class CCS811:
         buf = bytearray(
             [
                 _THRESHOLDS,
-                ((low_med >> 8) & 0xF),
-                (low_med & 0xF),
-                ((med_high >> 8) & 0xF),
-                (med_high & 0xF),
+                ((low_med >> 8) & 0xFF),
+                (low_med & 0xFF),
+                ((med_high >> 8) & 0xFF),
+                (med_high & 0xFF),
                 hysteresis,
             ]
         )
